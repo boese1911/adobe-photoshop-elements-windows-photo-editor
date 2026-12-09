@@ -1,0 +1,1 @@
+# adobe-photoshop-elements-windows-photo-editor
